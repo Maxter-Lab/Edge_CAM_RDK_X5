@@ -7,6 +7,8 @@ The application combines a YOLO-style ONNX plate detector running through ONNX R
 > **Demo / Experimental:** this repository presents a demonstration version of the project. It is under active development and is not a production-ready deployment. Recognition accuracy and performance depend on the models, camera, lighting conditions, and device configuration.
 
 > Application code only. Model weights are not included. Provide model files that you are authorized to use.
+<img width="1018" height="996" alt="2custom" src="https://github.com/user-attachments/assets/735489a3-70af-4d3a-b75c-760a3c35a2f4" />
+<img width="1046" height="990" alt="1custom" src="https://github.com/user-attachments/assets/5057dd07-4602-4d47-9fe0-a9da2ffda7fd" />
 
 ## Pipeline
 
